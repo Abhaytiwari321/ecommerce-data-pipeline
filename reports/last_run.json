@@ -1,0 +1,77 @@
+{
+  "extract": {
+    "result": {
+      "orders": 99441,
+      "order_items": 112650,
+      "payments": 103886,
+      "reviews": 99224,
+      "customers": 99441,
+      "sellers": 3095,
+      "products": 32951,
+      "category_translation": 71
+    },
+    "seconds": 10.6
+  },
+  "silver": {
+    "result": {
+      "orders": 99441,
+      "order_items": 112650,
+      "payments": 99440,
+      "reviews": 98673,
+      "customers": 99441,
+      "sellers": 3095,
+      "products": 32951
+    },
+    "seconds": 9.2
+  },
+  "quality_silver": {
+    "result": 11,
+    "seconds": 3.0
+  },
+  "gold": {
+    "result": {
+      "fact_order_items": 112650,
+      "dim_customer": 99441,
+      "dim_seller": 3095,
+      "dim_product": 32951,
+      "dim_date": 800,
+      "mart_monthly_sales": 24,
+      "mart_category_performance": 74,
+      "mart_delivery_by_state": 27,
+      "mart_seller_performance": 3053
+    },
+    "seconds": 7.5
+  },
+  "quality_gold": {
+    "result": 3,
+    "seconds": 0.6
+  },
+  "load_postgres": {
+    "result": {
+      "dim_date": 800,
+      "dim_customer": 99441,
+      "dim_seller": 3095,
+      "dim_product": 32951,
+      "fact_order_items": 112650,
+      "mart_monthly_sales": 24,
+      "mart_category_performance": 74,
+      "mart_delivery_by_state": 27,
+      "mart_seller_performance": 3053
+    },
+    "seconds": 1.8
+  },
+  "load_duckdb": {
+    "result": {
+      "dim_date": 800,
+      "dim_customer": 99441,
+      "dim_seller": 3095,
+      "dim_product": 32951,
+      "fact_order_items": 112650,
+      "mart_monthly_sales": 24,
+      "mart_category_performance": 74,
+      "mart_delivery_by_state": 27,
+      "mart_seller_performance": 3053
+    },
+    "seconds": 0.4
+  }
+}

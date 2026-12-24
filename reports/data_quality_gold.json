@@ -1,0 +1,26 @@
+[
+  {
+    "layer": "gold",
+    "table": "fact_order_items",
+    "check": "grain unique",
+    "passed": true,
+    "failed_rows": 0,
+    "severity": "critical"
+  },
+  {
+    "layer": "gold",
+    "table": "fact_order_items",
+    "check": "every row has a date in dim_date",
+    "passed": true,
+    "failed_rows": 0,
+    "severity": "critical"
+  },
+  {
+    "layer": "gold",
+    "table": "fact_order_items",
+    "check": "item_total = price + freight",
+    "passed": true,
+    "failed_rows": 0,
+    "severity": "critical"
+  }
+]

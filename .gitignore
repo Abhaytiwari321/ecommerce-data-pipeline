@@ -1,0 +1,12 @@
+data/landing/
+data/bronze/
+data/silver/
+data/gold/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+spark-warehouse/
+metastore_db/
+derby.log
+*.log

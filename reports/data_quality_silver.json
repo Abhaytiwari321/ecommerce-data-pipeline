@@ -1,0 +1,90 @@
+[
+  {
+    "layer": "silver",
+    "table": "orders",
+    "check": "order_id unique",
+    "passed": true,
+    "failed_rows": 0,
+    "severity": "critical"
+  },
+  {
+    "layer": "silver",
+    "table": "orders",
+    "check": "keys not null",
+    "passed": true,
+    "failed_rows": 0,
+    "severity": "critical"
+  },
+  {
+    "layer": "silver",
+    "table": "order_items",
+    "check": "(order_id, order_item_id) unique",
+    "passed": true,
+    "failed_rows": 0,
+    "severity": "critical"
+  },
+  {
+    "layer": "silver",
+    "table": "order_items",
+    "check": "price and freight not negative",
+    "passed": true,
+    "failed_rows": 0,
+    "severity": "critical"
+  },
+  {
+    "layer": "silver",
+    "table": "order_items",
+    "check": "every item has an order",
+    "passed": true,
+    "failed_rows": 0,
+    "severity": "critical"
+  },
+  {
+    "layer": "silver",
+    "table": "order_items",
+    "check": "every item has a product",
+    "passed": true,
+    "failed_rows": 0,
+    "severity": "critical"
+  },
+  {
+    "layer": "silver",
+    "table": "order_items",
+    "check": "every item has a seller",
+    "passed": true,
+    "failed_rows": 0,
+    "severity": "critical"
+  },
+  {
+    "layer": "silver",
+    "table": "orders",
+    "check": "every order has a customer",
+    "passed": true,
+    "failed_rows": 0,
+    "severity": "critical"
+  },
+  {
+    "layer": "silver",
+    "table": "reviews",
+    "check": "review_score between 1 and 5",
+    "passed": true,
+    "failed_rows": 0,
+    "severity": "critical"
+  },
+  {
+    "layer": "silver",
+    "table": "orders",
+    "check": "delivered orders have a delivery date",
+    "passed": false,
+    "failed_rows": 8,
+    "severity": "warning"
+  },
+  {
+    "layer": "silver",
+    "table": "orders",
+    "check": "delivery date not before purchase",
+    "passed": true,
+    "failed_rows": 0,
+    "severity": "warning"
+  }
+]
