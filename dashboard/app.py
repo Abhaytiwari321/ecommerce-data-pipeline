@@ -70,7 +70,7 @@ with right:
         y=alt.Y("category:N", sort="-x", title=None),
         tooltip=["category", alt.Tooltip("revenue:Q", format=",.0f")],
     ).properties(height=300)
-    st.altair_chart(chart, use_container_width=True)
+    st.altair_chart(chart, width="stretch")
 
 left, right = st.columns(2)
 with left:
