@@ -2,7 +2,7 @@
 
 An end-to-end batch data pipeline that turns **550,000+ raw rows** of real Brazilian e-commerce data (Olist, 9 source tables) into an analytics-ready **star schema in PostgreSQL**. It uses PySpark (bronze/silver/gold layers), automated data quality checks, Apache Airflow for orchestration and a Streamlit dashboard.
 
-**Live dashboard:** _coming soon_
+**Live dashboard:** [olist-data-pipeline-abhay.streamlit.app](https://olist-data-pipeline-abhay.streamlit.app)
 
 ```mermaid
 flowchart LR
