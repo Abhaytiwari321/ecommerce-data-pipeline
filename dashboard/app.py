@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 
+import altair as alt
 import duckdb
 import pandas as pd
 import streamlit as st
@@ -64,7 +65,12 @@ with right:
     cats = q(f"""SELECT p.product_category AS category, SUM(f.price) AS revenue
                  {base.replace('WHERE', 'JOIN dim_product p ON p.product_id = f.product_id WHERE')}
                  GROUP BY 1 ORDER BY 2 DESC LIMIT 10""")
-    st.bar_chart(cats.set_index("category"), horizontal=True, height=300)
+    chart = alt.Chart(cats).mark_bar().encode(
+        x=alt.X("revenue:Q", title="Revenue (R$)"),
+        y=alt.Y("category:N", sort="-x", title=None),
+        tooltip=["category", alt.Tooltip("revenue:Q", format=",.0f")],
+    ).properties(height=300)
+    st.altair_chart(chart, use_container_width=True)
 
 left, right = st.columns(2)
 with left:
